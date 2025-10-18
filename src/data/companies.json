@@ -1,0 +1,202 @@
+[
+  {
+    "id": 1,
+    "name": "TechCorp Solutions",
+    "location": "Bengaluru, Karnataka",
+    "industry": "Technology",
+    "description": "Leading provider of cloud-based software solutions for enterprise clients.",
+    "employees": "500-1000",
+    "founded": 2015,
+    "website": "https://techcorp.com"
+  },
+  {
+    "id": 2,
+    "name": "GreenEnergy Co",
+    "location": "Pune, Maharashtra",
+    "industry": "Energy",
+    "description": "Renewable energy solutions and sustainable technology innovations.",
+    "employees": "100-500",
+    "founded": 2018,
+    "website": "https://greenenergy.com"
+  },
+  {
+    "id": 3,
+    "name": "MediCare Plus",
+    "location": "Hyderabad, Telangana",
+    "industry": "Healthcare",
+    "description": "Advanced medical technology and healthcare management systems.",
+    "employees": "1000+",
+    "founded": 2010,
+    "website": "https://medicareplus.com"
+  },
+  {
+    "id": 4,
+    "name": "FinanceFlow",
+    "location": "Mumbai, Maharashtra",
+    "industry": "Finance",
+    "description": "Digital banking and financial services platform.",
+    "employees": "500-1000",
+    "founded": 2017,
+    "website": "https://financeflow.com"
+  },
+  {
+    "id": 5,
+    "name": "EduTech Innovations",
+    "location": "Delhi, NCR",
+    "industry": "Education",
+    "description": "Revolutionary educational technology and online learning platforms.",
+    "employees": "100-500",
+    "founded": 2019,
+    "website": "https://edutech.com"
+  },
+  {
+    "id": 6,
+    "name": "RetailMax",
+    "location": "Ahmedabad, Gujarat",
+    "industry": "Retail",
+    "description": "E-commerce platform and retail management solutions.",
+    "employees": "500-1000",
+    "founded": 2016,
+    "website": "https://retailmax.com"
+  },
+  {
+    "id": 7,
+    "name": "AutoDrive Systems",
+    "location": "Pune, Maharashtra",
+    "industry": "Automotive",
+    "description": "Autonomous vehicle technology and smart transportation solutions.",
+    "employees": "1000+",
+    "founded": 2014,
+    "website": "https://autodrive.com"
+  },
+  {
+    "id": 8,
+    "name": "FoodTech Solutions",
+    "location": "Chennai, Tamil Nadu",
+    "industry": "Food & Beverage",
+    "description": "Innovative food technology and sustainable agriculture solutions.",
+    "employees": "100-500",
+    "founded": 2020,
+    "website": "https://foodtech.com"
+  },
+  {
+    "id": 9,
+    "name": "RealEstate Pro",
+    "location": "Noida, Uttar Pradesh",
+    "industry": "Real Estate",
+    "description": "Digital real estate platform and property management services.",
+    "employees": "100-500",
+    "founded": 2018,
+    "website": "https://realestatepro.com"
+  },
+  {
+    "id": 10,
+    "name": "Entertainment Hub",
+    "location": "Mumbai, Maharashtra",
+    "industry": "Entertainment",
+    "description": "Digital media production and entertainment streaming services.",
+    "employees": "500-1000",
+    "founded": 2017,
+    "website": "https://entertainmenthub.com"
+  },
+  {
+    "id": 11,
+    "name": "LogisticsMax",
+    "location": "Gurugram, Haryana",
+    "industry": "Logistics",
+    "description": "Supply chain management and logistics optimization solutions.",
+    "employees": "1000+",
+    "founded": 2013,
+    "website": "https://logisticsmax.com"
+  },
+  {
+    "id": 12,
+    "name": "CyberSecure",
+    "location": "Bengaluru, Karnataka",
+    "industry": "Cybersecurity",
+    "description": "Advanced cybersecurity solutions and threat protection services.",
+    "employees": "100-500",
+    "founded": 2019,
+    "website": "https://cybersecure.com"
+  },
+  {
+    "id": 13,
+    "name": "AgriTech Solutions",
+    "location": "Indore, Madhya Pradesh",
+    "industry": "Agriculture",
+    "description": "Smart farming technology and agricultural automation systems.",
+    "employees": "100-500",
+    "founded": 2021,
+    "website": "https://agritech.com"
+  },
+  {
+    "id": 14,
+    "name": "TravelTech",
+    "location": "Jaipur, Rajasthan",
+    "industry": "Travel & Tourism",
+    "description": "Travel booking platform and tourism management solutions.",
+    "employees": "500-1000",
+    "founded": 2016,
+    "website": "https://traveltech.com"
+  },
+  {
+    "id": 15,
+    "name": "SportsTech Innovations",
+    "location": "Kochi, Kerala",
+    "industry": "Sports",
+    "description": "Sports technology and athletic performance analytics.",
+    "employees": "100-500",
+    "founded": 2020,
+    "website": "https://sportstech.com"
+  },
+  {
+    "id": 16,
+    "name": "Fashion Forward",
+    "location": "Delhi, NCR",
+    "industry": "Fashion",
+    "description": "Sustainable fashion technology and digital design solutions.",
+    "employees": "100-500",
+    "founded": 2019,
+    "website": "https://fashionforward.com"
+  },
+  {
+    "id": 17,
+    "name": "Construction Pro",
+    "location": "Hyderabad, Telangana",
+    "industry": "Construction",
+    "description": "Construction management software and building technology solutions.",
+    "employees": "500-1000",
+    "founded": 2015,
+    "website": "https://constructionpro.com"
+  },
+  {
+    "id": 18,
+    "name": "MediaStream",
+    "location": "Bengaluru, Karnataka",
+    "industry": "Media",
+    "description": "Digital media streaming and content distribution platform.",
+    "employees": "1000+",
+    "founded": 2014,
+    "website": "https://mediastream.com"
+  },
+  {
+    "id": 19,
+    "name": "LegalTech Solutions",
+    "location": "Chandigarh, Punjab",
+    "industry": "Legal",
+    "description": "Legal technology and case management software solutions.",
+    "employees": "100-500",
+    "founded": 2018,
+    "website": "https://legaltech.com"
+  },
+  {
+    "id": 20,
+    "name": "Insurance Plus",
+    "location": "Bhopal, Madhya Pradesh",
+    "industry": "Insurance",
+    "description": "Digital insurance platform and risk management solutions.",
+    "employees": "500-1000",
+    "founded": 2017,
+    "website": "https://insuranceplus.com"
+  }
+]
